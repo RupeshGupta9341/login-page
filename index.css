@@ -1,0 +1,114 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body
+
+{
+    background-image: url(https://t4.ftcdn.net/jpg/21/02/22/53/240_F_2102225361_Yr2GQf73tJBDjmBbvZm4LFrv6nqahMoO.jpg);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-transform: capitalize;
+    display: flex;
+    justify-content: center;
+    place-items: center;
+    min-height: 100vh;
+    
+} 
+
+#papa
+{
+    background-color:rgb(214, 212, 212);
+    height: 300px;
+    width: 500px; 
+    text-align: center;
+    position: relative;
+   
+}
+#papa:hover
+{
+    background: #3F5EFB;
+   background: radial-gradient(circle, rgba(63, 94, 251, 1) 16%, rgba(97, 90, 225, 1) 31%, rgba(118, 87, 209, 1) 41%, rgba(149, 83, 186, 1) 54%, rgba(182, 79, 161, 1) 69%, rgba(200, 77, 147, 1) 77%, rgba(224, 74, 128, 1) 88%, rgba(236, 72, 119, 1) 93%, rgba(252, 70, 107, 1) 100%);
+    
+}
+input
+{
+    background-color: rgb(164, 161, 158);
+   padding: 10px 30px;
+    cursor: pointer;
+    border-color: brown;
+    color: rgb(237, 10, 71);
+    text-align: center;
+    margin-top: 20px;
+    font-size: 15px;
+    border-radius: 20px;
+    
+}
+.btn
+{
+    background-color: rgb(69, 69, 237);
+   padding: 7px;
+   border-radius: 35%;
+   font-size: 20px;
+   position: absolute;
+   top:200px;
+   left:390px;
+   border-width: 4px;
+   border-color: red;
+   animation: button ;
+   animation-duration: 1.5s;
+   animation-iteration-count: infinite;
+   animation-direction: alternate;
+   box-shadow: 2px 5px 7px rgb(112, 101, 101);
+   
+
+}  
+/* @keyframes button{
+
+    from{
+       background-color: rgb(249, 12, 52);
+       transform: rotate(4deg);
+    }
+    to{
+        background-color: white;
+        transform: rotate(-4deg);
+    }
+} */
+
+@keyframes button{
+
+    0%{
+        background-color: rgb(249, 12, 52); 
+        transform: rotate(30deg);
+        
+    }
+    50%{background-color: yellow;}
+    80%{background-color: burlywood;}
+    100%{background-color: #3F5EFB;
+    transform: rotate(-30deg) scale(1.2);
+    }
+
+}
+
+
+
+
+input:hover{  
+      background-color:white ;
+    border-width: 5px;
+    border-color: blueviolet;
+    transition-duration: 1s;
+}
+
+.tag
+{
+   position: absolute;
+   margin-top: 80px;
+   color: white;
+   font-size: 20px;
+}
+a{
+    color: black;
+    text-decoration: none;
+}

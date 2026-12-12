@@ -1,0 +1,96 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body
+{
+     background-image: url(https://t4.ftcdn.net/jpg/21/02/22/53/240_F_2102225361_Yr2GQf73tJBDjmBbvZm4LFrv6nqahMoO.jpg); 
+    display: flex;
+    justify-content: center;
+    place-items: center;
+    min-height: 100vh;
+}
+#parent
+{
+    background: linear-gradient(45deg, red, white,blue);
+    height: 500px;
+    width: 500px;
+    display: flex;
+    position: relative; 
+
+}
+
+.box
+{
+    margin-top: 390px;
+    background-color: rgb(158, 171, 140);
+    margin-right: 20px;
+    height: 100px;
+    width: 100px;
+    text-align: center;
+    color: red;
+    font-size: 30px;
+    
+}
+#box2{
+      position: absolute;
+      bottom:390px;
+      left: 20px;
+}
+ 
+#box3
+{
+    position: absolute;
+    bottom: 390px;
+    right:0px;
+}
+#box4{
+    position: absolute;
+    right: 0px;
+}
+
+#box1{
+    position: absolute;
+    left: 20px;
+
+
+}
+#box5{
+   
+    position: absolute;
+    bottom: 185px;
+    left: 210px;
+   animation:box5 ;
+  animation-iteration-count: infinite;
+  animation-duration:3s ;
+  animation-direction: alternate;
+
+}
+@keyframes box5{
+    from{
+        scale: 0;
+        rotate: 0deg;
+    }
+    to{
+        scale: 1.5;
+        rotate: 360deg;
+        transition-delay: 6s;
+    }
+}
+
+img{
+    height: 100px;
+    width: 100px;
+
+}
+
+
+
+
+
+
+
+
+
